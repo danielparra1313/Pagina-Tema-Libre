@@ -1,0 +1,20 @@
+:root {
+    --fondo: #fff0f7;
+    --fondo-transparente: rgba(255,240,247,0.5);
+    --texto: #4a4a4a;
+    --carmesi: rgba(220,20,60);
+    --carmesi-transparente: rgba(220,20,60,0.8);
+    --lila: #b57bff;
+    --lila-transparente: rgba(181,123,255,0.9);
+    --blanco: #ffffff;
+    --blanco-transparente: rgba(255,255,255,0.5);
+    --sombra: rgba(255,126,184,0.3);
+    --negro-transparente-suave: rgba(0,0,0,0.2);
+    --negro-transparente-medio: rgba(0,0,0,0.1);
+    --negro-transparente-bajo: rgba(0,0,0,0.05);
+    --gradient-seccion-extra-a: rgba(255,126,184,0.1);
+    --gradient-seccion-extra-b: rgba(181,123,255,0.1);
+    --ubicacion-fondo: rgba(255,255,255,0.1);
+    --ubicacion-text-bg: rgba(255,126,184,0.08);
+}
+
